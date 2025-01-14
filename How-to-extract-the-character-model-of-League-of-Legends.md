@@ -12,7 +12,7 @@ Enter the characters directory of League of Legends `\Game\DATA\FINAL\Champions`
 
 <img src="https://github.com/user-attachments/assets/2a751d3b-c2a5-43ca-af27-1b621052bffc" width="600" />
 
-## Generate `.glb` file
+## Generate `.glb` model file
 
 Download and unzip [lol2gltf](https://github.com/Crauzer/lol2gltf/releases/download/3.0.2/lol2gltf_3.0.2.zip)
 
@@ -23,5 +23,7 @@ Download and unzip [lol2gltf](https://github.com/Crauzer/lol2gltf/releases/downl
 3. Select material textures `Zoe\assets\characters\zoe\skins\base\zoe_base_*.dds`
 4. Add animations `Zoe\assets\characters\zoe\skins\base\animations\*.anm`
 5. Export to `Zoe.glb` (glTF Binary)
+
+You can test the generated `.glb` model file on [https://www.gltfeditor.com/](https://www.gltfeditor.com/)
 
 <img src="https://github.com/user-attachments/assets/71808b8b-9aec-455b-9cb6-47d2aec6fea4" width="600" />
