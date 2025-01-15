@@ -13,11 +13,11 @@ desktop-lol-champion
                 └ ...
 ```
 
-3. Right click on the tray icon and open the **Editor**
+## Edit the app’s model data
+
+Right click on the tray icon and open the **Editor**
 
 <img src="https://github.com/user-attachments/assets/7c060e17-d201-4078-895b-f48ae0c2b1f9" width="600" />
-
-## Edit the app’s model data
 
 1. 【Model】 Open `\desktop-lol-champion\models\Yasuo\Yasuo.glb`
 2. 【Data】 Add a new animation group
