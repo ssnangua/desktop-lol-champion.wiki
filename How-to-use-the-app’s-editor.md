@@ -1,8 +1,7 @@
 ## Get the character model and voices
 
-1. Extract the character model and voices of **League of Legends** and generate `.glb` model file
-2. Extract the character voices of **League of Legends**
-3. Put them in the models directory of the application
+1. Extract the character **model** and **voice**s of **League of Legends** and generate `.glb` model file
+2. Put them in the `models` directory of the application
 
 ```
 desktop-lol-champion
@@ -14,7 +13,7 @@ desktop-lol-champion
                 └ ...
 ```
 
-4. Right click on the tray icon and open the **Editor**
+3. Right click on the tray icon and open the **Editor**
 
 <img src="https://github.com/user-attachments/assets/7c060e17-d201-4078-895b-f48ae0c2b1f9" width="600" />
 
