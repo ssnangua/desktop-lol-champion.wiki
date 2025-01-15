@@ -1,1 +1,3 @@
-Welcome to the desktop-lol-champion wiki!
+1. [How to extract the character **model** of **League of Legends**](https://github.com/ssnangua/desktop-lol-champion/wiki/How-to-extract-the-character-model-of-League-of-Legends)
+2. [How to extract the character **voices** of **League of Legends**](https://github.com/ssnangua/desktop-lol-champion/wiki/How-to-extract-the-character-voices-of-League-of-Legends)
+3. [How to use the app’s **Editor**](https://github.com/ssnangua/desktop-lol-champion/wiki/How-to-use-the-app%E2%80%99s-editor)
