@@ -22,9 +22,9 @@ Just write a simple batch script `tex2dds.bat` to convert all `.tex` images at o
 for /r %%i in (*.tex) do (tex2dds.exe "%%i")
 ```
 
-### Convert `.dds` to `.png`
-
 Put `tex2dds.exe` and `tex2dds.bat` in the directory `Zoe\assets\characters\zoe\`, and then run `tex2dds.bat`.
+
+### Convert `.dds` to `.png`
 
 By the way, `.dds` images can be converted to `.png` format using [DDStronk](https://github.com/scorpdx/ddstronk/releases/download/v1.0/DDStronk_win-x86.zip), just drop the `.dds` image onto `DDStronk.exe`.
 
